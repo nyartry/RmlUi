@@ -1,0 +1,48 @@
+<rml>
+<head>
+<title>DirectX 12 UI Sample</title>
+<link type="text/rcss" href="directx12_ui.rcss"/>
+</head>
+<body data-model="dx12_hud">
+	<section id="scene">
+		<div class="grid"></div>
+		<div class="scanline"></div>
+	</section>
+
+	<main>
+		<header>
+			<h1>DirectX 12 HUD</h1>
+			<p>{{status}}</p>
+		</header>
+
+		<section class="panel">
+			<div class="row">
+				<span>Shield</span>
+				<strong>{{shield_percent}}%</strong>
+			</div>
+			<progress max="100" data-attr-value="shield"/>
+
+			<div class="actions">
+				<button data-event-click="add_click">Pulse UI</button>
+				<button data-event-click="toggle_diagnostics">Diagnostics</button>
+				<button data-event-click="reset">Reset</button>
+			</div>
+		</section>
+
+		<section class="panel compact" data-if="diagnostics_visible">
+			<div class="metric">
+				<span>Frames</span>
+				<strong>{{frame_count}}</strong>
+			</div>
+			<div class="metric">
+				<span>Runtime</span>
+				<strong>{{runtime_seconds}}s</strong>
+			</div>
+			<div class="metric">
+				<span>Clicks</span>
+				<strong>{{button_clicks}}</strong>
+			</div>
+		</section>
+	</main>
+</body>
+</rml>

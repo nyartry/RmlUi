@@ -18,6 +18,7 @@ This directory contains basic applications that demonstrate initialisation, usag
 - `custom_log` Setting up custom logging.
 - `data_binding` Setting up and using data bindings.
 - `demo` Demonstrates a variety of features in RmlUi and includes a sandbox for playing with RML/RCSS.
+- `directx12_ui` Minimal DirectX 12 HUD sample with RML/RCSS UI and C++ data binding. Only enabled when using a DX12 backend and a default font engine.
 - `drag` Dragging elements between containers.
 - `effects` Advanced rendering effects, including filters, gradients and box shadows. Only enabled with supported backends.
 - `harfbuzz` Advanced text shaping. Only enabled when [HarfBuzz](https://harfbuzz.github.io/) is enabled.

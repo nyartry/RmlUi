@@ -9385,6 +9385,13 @@ void RenderInterface_DX12::TextureMemoryManager::Alloc_As_Placed(size_t base_mem
 #endif
 	}
 
+	if (info_for_alloc.SizeInBytes > m_size_limit_for_being_placed)
+	{
+		desc.Alignment = 0;
+		Alloc_As_Committed(base_memory, total_memory, desc, p_impl, p_data);
+		return;
+	}
+
 	int heap_index{-1};
 	auto* p_block = Get_AvailableBlock(info_for_alloc.SizeInBytes, &heap_index);
 

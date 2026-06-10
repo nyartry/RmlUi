@@ -1,0 +1,161 @@
+body {
+	display: block;
+	position: relative;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	font-family: LatoLatin;
+	color: #eef4ff;
+	background: #101923;
+}
+
+section, main, header, div, p, h1, span, strong {
+	display: block;
+}
+
+#scene {
+	position: absolute;
+	left: 0;
+	right: 0;
+	top: 0;
+	bottom: 0;
+	background: #142130;
+}
+
+.grid {
+	position: absolute;
+	left: 42dp;
+	top: 42dp;
+	width: 520dp;
+	height: 1dp;
+	background: #65c6ff44;
+	opacity: 0.7;
+}
+
+.scanline {
+	position: absolute;
+	left: 0;
+	right: 0;
+	top: 50%;
+	height: 2dp;
+	background: #8af7ff;
+	opacity: 0.5;
+	animation: 3s linear infinite sweep;
+}
+
+@keyframes sweep {
+	from { top: 0%; }
+	to { top: 100%; }
+}
+
+main {
+	position: absolute;
+	left: 64dp;
+	top: 56dp;
+	width: 430dp;
+}
+
+header {
+	margin-bottom: 18dp;
+}
+
+h1 {
+	margin: 0 0 8dp;
+	font-size: 42dp;
+	font-weight: bold;
+	color: #ffffff;
+}
+
+p {
+	margin: 0;
+	font-size: 18dp;
+	color: #c6d8e8;
+}
+
+.panel {
+	margin-bottom: 14dp;
+	padding: 20dp;
+	background: #172533dd;
+	border: 1dp #6dcff633;
+	border-radius: 6dp;
+}
+
+.compact {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+}
+
+.row {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 10dp;
+}
+
+.row span {
+	color: #a8c2d5;
+	font-size: 16dp;
+}
+
+.row strong {
+	color: #8df0c2;
+	font-size: 22dp;
+}
+
+progress {
+	display: block;
+	width: 100%;
+	height: 18dp;
+	margin-bottom: 18dp;
+	background: #0c141c;
+	border: 1dp #38576c;
+	border-radius: 4dp;
+}
+
+progress fill {
+	background: #33d49c;
+	decorator: linear-gradient(90deg, #33d49c, #8af7ff);
+}
+
+.actions {
+	display: flex;
+	flex-direction: row;
+	gap: 10dp;
+}
+
+button {
+	display: inline-block;
+	padding: 9dp 13dp;
+	min-width: 108dp;
+	font-size: 15dp;
+	color: #ffffff;
+	background: #276080;
+	border: 1dp #86d7ff66;
+	border-radius: 4dp;
+	cursor: pointer;
+}
+
+button:hover {
+	background: #347a9e;
+}
+
+button:active {
+	background: #1f4f68;
+}
+
+.metric {
+	width: 30%;
+}
+
+.metric span {
+	margin-bottom: 6dp;
+	font-size: 13dp;
+	color: #9eb8cc;
+}
+
+.metric strong {
+	font-size: 23dp;
+	color: #ffffff;
+}
